@@ -1,0 +1,15 @@
+[package]
+name = "vulp"
+version = "0.1.0"
+edition = "2021"
+authors = ["NULLSHADExXxNdz213 <nullshade@protonmail.com>"]
+description = "Fast normalization and validation library for url:login:password strings, uses vc, memchr, url, smallvec"
+license = "MIT"
+categories = ["validation", "line", "url:login:password"]
+readme = "README.md"
+
+[dependencies]
+vc = { git = "https://github.com/BigBrainsClub/VC" }
+memchr = "2.7.4"
+url = "2.5.4"
+smallvec = "1.14.0"
